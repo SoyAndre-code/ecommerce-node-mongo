@@ -1,0 +1,8 @@
+# Dependencias
+backend/node_modules/
+
+# Variables de entorno
+.env
+
+# Carpeta de pruebas o temporales
+fin del curso/
